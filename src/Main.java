@@ -5,7 +5,7 @@ public class Main {
     public static void main(String[] args){
 
 
-        String url = "time-b.timefreq.bld.gov";
+        String url = "time-b.timefreq.bldrdoc.gov";
         Connection c = new Connection(url, 13);
 
         String response = serverNachrichtAusgeben(c);
